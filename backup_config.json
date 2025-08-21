@@ -1,0 +1,35 @@
+{
+  "source_directory": "/Users/zhanglijun/Documents/tow",
+  "target_directory": "/Volumes/G-DRIVE ZhangLijun/MactoDrive",
+    "log_file": "backup.log",
+    "enable_logging": true,
+    "show_progress": true,
+    "backup_hidden_files": true,
+    "max_log_size_mb": 10,
+    "exclude_extensions": [
+        ".tmp",
+        ".temp"
+    ],
+    "exclude_directories": [
+        ".git",
+        "__pycache__"
+    ],
+    "max_workers": 2,
+    "use_batch_mode": true,
+    "verify_copy": false,
+    "buffer_size_mb": 4,
+    "scan_chunk_size": 500,
+    "use_streaming_mode": true,
+    "memory_limit_mb": 2048,
+    "enable_recovery": true,
+    "auto_resume": true,
+    "max_retry_attempts": 2,
+    "retry_delay_seconds": 1,
+    "log_level": "INFO",
+    "log_format": "text",
+    "log_backup_count": 5,
+    "enable_console_log": true,
+    "enable_file_log": true,
+    "separate_error_log": true,
+    "backup_mode": "incremental"
+}
